@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <!-- Navbar-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"
+          ><img src="logo.jpg" alt="logo" width="80"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#destinations">Destinations</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Carousel-->
+    <div id="carouselExampleIndicators" class="carousel slide">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="3"
+          aria-label="Slide 4"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="lighthouse.jpg" class="d-block w-100" alt="lighthouse" />
+        </div>
+        <div class="carousel-item">
+          <img src="geese.jpg" class="d-block w-100" alt="geese" />
+        </div>
+        <div class="carousel-item">
+          <img src="mountain.jpg" class="d-block w-100" alt="mountain" />
+        </div>
+        <div class="carousel-item">
+          <img src="waaterfalls.jpg" class="d-block w-100" alt="waterfall" />
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!--Main container-->
+    <div class="container">
+      <h1 class="text-center p-5 mb-5 mt-5">Tour India Today</h1>
+
+      <div class="w-100 bg-dark-subtle p-5 mb-5">
+      <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere
+                delectus aut laudantium eius corrupti voluptatibus explicabo
+                nam. Hic ipsum expedita numquam! Vel earum molestias, harum
+                quaerat voluptatem fugiat. Vitae, voluptatem!
+              </p>
+        <button type="button" class="btn btn-primary btn-lg">
+          Book Your Trip Now
+        </button>
+      </div>
+
+      <h2 id="destinations" class="fs-1 p-5 mt-5 mb-5 text-center">
+        POPULAR DESTINATIONS
+      </h2>
+
+      <div class="row">
+        <div class="col">
+          <!--Card 1-->
+          <div class="card" style="width: 18rem">
+            <img src="mountain.jpg" height="200px"  class="card-img-top" alt="mountains" />
+            <div class="card-body">
+              <h5 class="card-title">Banff</h5>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere
+                delectus aut laudantium eius corrupti voluptatibus explicabo
+                nam. Hic ipsum expedita numquam! Vel earum molestias, harum
+                quaerat voluptatem fugiat. Vitae, voluptatem!
+              </p>
+              <a href="#" class="btn btn-primary">Read more</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <!--Card 2-->
+          <div class="card" style="width: 18rem">
+            <img src="yukon.jpg" height="200px" class="card-img-top" alt="yukon" />
+            <div class="card-body">
+              <h5 class="card-title">Yukon</h5>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere
+                delectus aut laudantium eius corrupti voluptatibus explicabo
+                nam. Hic ipsum expedita numquam! Vel earum molestias, harum
+                quaerat voluptatem fugiat. Vitae, voluptatem!
+              </p>
+              <a href="#" class="btn btn-primary">Read more</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <!--Card 3-->
+          <div class="card" style="width: 18rem">
+            <img src="lighthouse.jpg" height="200px" class="card-img-top" alt="lighthouse" />
+            <div class="card-body">
+              <h5 class="card-title">Peggy`s Cove</h5>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere
+                delectus aut laudantium eius corrupti voluptatibus explicabo
+                nam. Hic ipsum expedita numquam! Vel earum molestias, harum
+                quaerat voluptatem fugiat. Vitae, voluptatem!
+              </p>
+              <a href="#" class="btn btn-primary">Read more</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <!--Card 4-->
+          <div class="card" style="width: 18rem">
+            <img src="waaterfalls.jpg" height="200px" class="card-img-top" alt="waterfalls" />
+            <div class="card-body">
+              <h5 class="card-title">waterfall</h5>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere
+                delectus aut laudantium eius corrupti voluptatibus explicabo
+                nam. Hic ipsum expedita numquam! Vel earum molestias, harum
+                quaerat voluptatem fugiat. Vitae, voluptatem!
+              </p>
+              <a href="#" class="btn btn-primary">Read more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- About-->
+    <h2 id="about" class="fs-1 p-5 mt-5 mb-5 text-center">About</h2>
+    <div class="row">
+      <div class="col-6">
+        <div class="bg-dark-subtle p-5 mt-5 mb-5">
+          <p>
+            <h2>Rates</h2>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum ea
+            ex magnam officiis perferendis voluptate necessitatibus dicta quas
+            quia iure eum quisquam nobis possimus, sed in corrupti nihil ipsa
+            doloribus eaque illum optio alias? Sed vitae necessitatibus
+            praesentium vero eius cum pariatur officiis ullam? In, vero eum.
+            Hic, optio nihil?
+          </p>
+        </div>
+      </div>
+      <div class="col-6">
+        <div class="bg-secondary text-white p-5 mt-5 mb-5">
+          <p>
+            <h2>Fees</h2>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum ea
+            ex magnam officiis perferendis voluptate necessitatibus dicta quas
+            quia iure eum quisquam nobis possimus, sed in corrupti nihil ipsa
+            doloribus eaque illum optio alias? Sed vitae necessitatibus
+            praesentium vero eius cum pariatur officiis ullam? In, vero eum.
+            Hic, optio nihil?
+          </p>
+        </div>
+      </div>
+      <div class="col-6">
+        <div class="bg-secondary text-white p-5 mt-5 mb-5">
+          <p>
+            <h2>Popuar Sites</h2>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum ea
+            ex magnam officiis perferendis voluptate necessitatibus dicta quas
+            quia iure eum quisquam nobis possimus, sed in corrupti nihil ipsa
+            doloribus eaque illum optio alias? Sed vitae necessitatibus
+            praesentium vero eius cum pariatur officiis ullam? In, vero eum.
+            Hic, optio nihil?
+          </p>
+        </div>
+      </div>
+      <div class="col-6">
+        <div class="bg-dark-subtle p-5 mt-5 mb-5">
+          <p>
+            <h2>Features</h2>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum ea
+            ex magnam officiis perferendis voluptate necessitatibus dicta quas
+            quia iure eum quisquam nobis possimus, sed in corrupti nihil ipsa
+            doloribus eaque illum optio alias? Sed vitae necessitatibus
+            praesentium vero eius cum pariatur officiis ullam? In, vero eum.
+            Hic, optio nihil?
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Us-->
+    <h2 id="contact" class="fs-1 p-5 mt-5 mb-5 text-center">Contact Us</h2>
+
+    <div class="w-100 bg-dark-subtle p-5 mb-5">
+      <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere
+                delectus aut laudantium eius corrupti voluptatibus explicabo
+                nam. Hic ipsum expedita numquam! Vel earum molestias, harum
+                quaerat voluptatem fugiat. Vitae, voluptatem!
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere
+                delectus aut laudantium eius corrupti voluptatibus explicabo
+                nam. Hic ipsum expedita numquam! Vel earum molestias, harum
+                quaerat voluptatem fugiat. Vitae, voluptatem!
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere
+                delectus aut laudantium eius corrupti voluptatibus explicabo
+                nam. Hic ipsum expedita numquam! Vel earum molestias, harum
+                quaerat voluptatem fugiat. Vitae, voluptatem!
+              </p>
+        <button type="button" class="btn btn-primary btn-lg"><a href="mailto: abc@def.com  class
+            text-white"></a>
+       Contact US For More Information
+        </button>
+      </div>
+
+       <h2 id="destinations" class="fs-1 p-5 mt-5 mb-5 text-center">Relax In Beautiful India</h2>
+      <img src="vacation.jpg" alt="vacation" class="w-100"mb-5>
+
+   </div>
+<!--End of div-->
+
+
+       <footer class="bg-dark mt-5 p-5 text-white text-center">
+        <p>&copy: Tour India Today</p>
+        <p><a href="mailto: abc@def.com">Email US</a></p>
+      </footer>
+
+
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

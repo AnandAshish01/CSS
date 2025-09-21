@@ -1,0 +1,61 @@
+/* Universal selectors*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Type slelectors  */
+p {
+    font-size: 16px;
+    margin: 10px 20px 15px 20px;
+}
+/* class slector  */
+.highlight {
+    background-color: blueviolet ;
+}
+/* Id Selectors  */
+#header{
+    background-color: beige;
+}
+/* Attribute selectors  */
+input[type="text"]{
+border: 2px solid blue;
+}
+/* Decendent Selectors  */
+article p {
+    font-style: italic;
+    color: white;
+    background-color: black;
+    
+}
+/* Child selectors  */
+div > p {
+    background-color: rgb(123, 21, 21);
+}
+/* Adjacant Siblings Selectors  */
+h1 + p {
+    font-weight: bold;
+}
+/* General Siblings Selectors  */
+h2 ~ p {
+    color: blueviolet;
+}
+/* Psuedo class selectors  */
+a:hover {
+    background-color: #3619b7;
+    text-decoration: none;
+    color: white;
+    padding: 5px;
+    margin: 5px;
+}
+/* Psuedo element selector  */
+p::first-letter {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+/* Grouping selectors  */
+h1, h2, h3 {
+    color: orange;
+}

@@ -1,0 +1,40 @@
+body {
+    background-color: red;
+}
+
+/* @media (max-width: 400px){
+    body {
+        background-color: aqua;
+    }
+}
+
+@media (max-width: 200px){
+    body {
+        background-color: grey;
+    }
+} */
+
+/*Min(starting from) matlab usse baare me and max(upto) matlab usse chhote me ::*/
+/* @media (min-width: 500px){
+    body {
+        background-color: grey;
+    }
+} */
+
+/* @media (min-width: 300px) and (max-width: 700px){
+    body {
+        background-color: grey;
+    }
+} */
+
+/* @media (300px <= width <= 700px){
+    body {
+        background-color: grey;
+    }
+} */
+
+/*Responsive media querries*;/
+
+
+
+/*Responsiveness is added in grid portfolio*/

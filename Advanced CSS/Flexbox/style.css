@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+.container {
+  height: 400px;
+  width: 100%;
+  border: 2px solid red;
+  /* gap: 10px; Defines gap between its children */
+
+  /*All the below properties is for container/Parent */
+
+  display: flex; /*All its children comes in one line/row */
+
+  /* flex-direction: row; Same as display flex */
+
+  /* flex-direction: column; Arrange all its child vartically */
+
+  /* flex-direction: row-reverse ; Right side se row bharna start ho jati hain form first */
+
+  /* flex-direction: column-reverse ; Bottom se box fill hona start hota hain */
+
+  /* flex-wrap: wrap; If the content is more than the width of the container then it will wrap container to the bottom ; */
+
+  /* flex-wrap: wrap-reverse; If the content is more than the width of the container then it will wrap container(bottom) to the top ; */
+
+  flex-flow: wrap row; /*flex-direction + flex-wrap || Shorthand for flex-direction and flex-wrap */
+
+  /*All Properties is for main-axis(x-axis)*/
+
+  /* justify-content: space-around; For alining items in the main axis || Space between the children is equal */
+
+  /* justify-content: space-between; Space between the children is equal and not space in left and right of corner container */
+
+  /* justify-content: flex-start; push all elements/child to start of parent container (by default too)  */
+
+  /* justify-content: flex-end; push all elements/child to end of container */
+
+  justify-content: center; /*push all elements/child to center of container */
+
+
+  /*All Properties is for cross-axis(y-axis)*/
+
+  align-items: center; /* Align all items to center of cross axis */
+
+  /* align-items: flex-start; push all items to start(top) of cross axis */
+
+  /* align-items: flex-end; push all items to end(bottom) of cross axis */
+
+  /*Align content is used for umltiple lines in cross axis:*/
+
+  /* align-content: flex-start; Align all the content/container/child to top */
+
+  /* align-content: flex-end; Align all the content/container/child to bottom */
+
+  /* align-content: space-around; Keeps the space between the children equal in cross axis */
+
+  /* align-content: space-evenly; Keeps the space between the children in cross axis is equal */
+
+}
+
+
+.box {
+  border: 2px solid green;
+  /* width: 80px; */
+  /* flex-basis: 25%; GIves 25% width to all boxes */
+}
+
+/*All the below properties is for child */
+
+/*The order property sets the selected container to
+the right-most part of parent container that shows it has highest priority in the flex container.::
+Doosre kisi box ko box-1 se right bhejne ke liye uski 
+order box-1 se badheni hogi*/
+
+#box-1 {
+    /* order: 1;
+    flex-grow: 1; /*(By default property 0)It will grow and take remaining width if any
+    other box sets 2 then it will grow 2x faster..|| It will grow faster*/
+
+    /* flex-basis: 100px; Defines initial width of the particular child in main axis */
+} 
+
+ #box-2{
+    /* flex-shrink: 2; By default poperty is 1 || This box will shrink faster || pahle shrink hoga */
+
+    /* flex: 0 0 200px; Shorthand property for flex-grow, flex-shrink, flex-basis */
+
+    align-self: flex-start; /*aligns a particular item in cross axis */
+}

@@ -1,0 +1,44 @@
+body{
+    background-color: #1a1a1a;
+    height: 100vh;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card{
+    height: 300px;
+    width:  300px;
+    background-color: rgb(216, 216, 216);
+    padding: 30px;
+    border-radius: 8px;
+}
+h1{
+    color: rgb(71, 71, 177);
+    text-align: center;
+    margin: 20px;
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+input{
+    padding: 10px;
+    border: solid rgb(17, 15, 15) 2px;
+    border-radius: 5px ;
+    margin-bottom: 10px;
+    background-color: #f2e6e6;
+}
+button{
+    border: solid black 2px;
+    padding: 10px;
+    color: white;
+    background-color: rgb(48, 48, 142);
+    border-radius: 5px;
+}
+button:hover{
+    background-color: blue;
+}

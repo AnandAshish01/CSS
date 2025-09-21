@@ -1,0 +1,9 @@
+p{
+    font-weight: bold;
+    color: aquamarine;
+}
+/* 
+order of spicifity of css::
+ INline 
+ internal 
+ external */

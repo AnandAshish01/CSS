@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    height: 1200 px;
+    border: 2px solid red;
+    display: grid; /* Grid works top to bottom for it s child*/
+    /* gap: 10px; */
+    row-gap: 20px;
+    column-gap: 15px;
+
+    /*gtc sets columns width */
+    /* grid-template-columns: 200px 200px 200px;  */
+
+    /*Fraction wise width of total*/
+    /* grid-template-columns: 1fr 2fr 1fr;  */
+
+     /*Fraction wise width of total using shorthand property --repeat/*/
+    /* grid-template-columns: repeat(3, 1fr) ; */
+
+     /*Many ways to set width*/
+    /* grid-template-columns: auto auto auto; */
+
+     /*gtr sets row-wise height */
+     /* grid-template-rows:100px 300px; */
+
+     /*To set height for remaining rows */
+     /* grid-auto-rows: 150px; */
+
+     /*For main axis*/
+     /* justify-content: center; */
+     /* justify-content: space-evenly; */
+
+     /*For vertical axis:*/
+     /* align-content:center ; */
+     /* align-items: center; */
+
+     /*We can directly name our content box grid item  ike header footer sidebar main ect*/
+     grid-template-areas:"hdr hdr hdr hdr"
+                          "sbr main main main" 
+                          "sbr main main main"
+                          "ftr ftr ftr ftr";
+
+
+}
+.box {
+    border: 2px solid green;
+    padding : 12px;
+}
+
+/*Properties for children::*/
+#box-1 {
+    /* background-color: bisque; */
+    /* For a single box */
+    /* justify-self:center ; */
+    /* align-self: end; */
+
+    /*For a child or a box to strech in a column*/
+    /* grid-column-start: 1; */
+    /* grid-column-end: 3; */
+
+    /*Shorthand for start end end */
+    /* grid-column: 1 / 3; */
+    /* grid-column: 1 / span 2; */
+
+    /*For a child or a box to strech in a row*/
+    /* grid-row: 1 / 4; */
+
+    /* Grid rows and grid column ek saath use karne ke liye grid area*/
+    /* grid-area: 1 /  1 / 3 / 3; */
+
+    /*Hum kisi bhi box ki position change kar sakte hain uske row or column
+    ki value ko change karkle*/
+
+    /*Is used to name a box to be used by grid template area*/
+    grid-area: hdr;
+
+}
+
+#box-2 {
+    grid-area: sbr;
+}
+
+#box-3 {
+    grid-area: main;
+}
+
+#box-4{
+    grid-area: ftr;
+}
